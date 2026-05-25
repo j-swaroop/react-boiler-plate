@@ -1,0 +1,153 @@
+// =============================================================================
+// TYPOGRAPHY
+// =============================================================================
+@use '../abstracts' as *;
+
+// Heading Styles
+h1,
+.h1 {}
+
+
+// Paragraph Styles
+p,
+.p {}
+
+// Small text
+.small {}
+
+// Large text
+.large {}
+
+// Text Colors
+.text-primary {}
+
+.text-secondary {}
+
+.text-success {}
+
+.text-danger {}
+
+.text-warning {}
+
+.text-info {}
+
+.text-light {}
+
+.text-dark {}
+
+.text-muted {}
+
+// Text Alignment
+.text-left {
+    text-align: left !important;
+}
+
+.text-right {
+    text-align: right !important;
+}
+
+.text-center {
+    text-align: center !important;
+}
+
+.text-justify {
+    text-align: justify !important;
+}
+
+// Text Transform
+.text-lowercase {
+    text-transform: lowercase !important;
+}
+
+.text-uppercase {
+    text-transform: uppercase !important;
+}
+
+.text-capitalize {
+    text-transform: capitalize !important;
+}
+
+// Font Weight
+.font-light {
+    font-weight: 300;
+}
+
+.font-light-50 {
+    font-weight: 350;
+}
+
+.font-normal {
+    font-weight: 400;
+}
+
+.font-normal-50 {
+    font-weight: 450;
+}
+
+.font-medium {
+    font-weight: 500;
+}
+
+.font-medium-50 {
+    font-weight: 550;
+}
+
+.font-semibold {
+    font-weight: 600;
+}
+
+.font-semibold-50 {
+    font-weight: 650;
+}
+
+.font-bold {
+    font-weight: 700;
+}
+
+.font-bold-50 {
+    font-weight: 750;
+}
+
+.font-extrabold {
+    font-weight: 800;
+}
+
+// Font Style
+.font-italic {
+    font-style: italic !important;
+}
+
+.font-style-normal {
+    font-style: normal !important;
+}
+
+// Text Decoration
+.underline {
+    text-decoration: underline !important;
+}
+
+.no-underline {
+    text-decoration: none !important;
+}
+
+.line-through {
+    text-decoration: line-through !important;
+}
+
+// List Styles
+ul,
+ol {}
+
+// Links
+a {}
+
+// Selection
+::selection {
+    // background-color: rgba($primary-color, 0.2);
+    // color: $gray-900;
+}
+
+::-moz-selection {
+    // background-color: rgba($primary-color, 0.2);
+    // color: $gray-900;
+}

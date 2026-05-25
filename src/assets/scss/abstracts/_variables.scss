@@ -1,0 +1,59 @@
+// =============================================================================
+// VARIABLES
+// =============================================================================
+@use "sass:color";
+
+// Typography
+$font-family-base: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+$font-family-heading: $font-family-base;
+$font-family-mono: 'SF Mono', Monaco, 'Cascadia Code', 'Roboto Mono', Consolas, 'Courier New', monospace;
+
+// Transitions
+$transition-fast: 150ms ease-in-out;
+$transition-base: 250ms ease-in-out;
+$transition-slow: 350ms ease-in-out;
+
+// Z-index Scale
+$z-dropdown: 1000;
+$z-sticky: 1020;
+$z-fixed: 1030;
+$z-modal-backdrop: 1040;
+$z-modal: 1050;
+$z-popover: 1060;
+$z-tooltip: 1070;
+
+// Color Palette
+$color-white: #ffffff;
+$color-black: #000000;
+$primary-color: #007bff;
+$secondary-color: #6c757d;
+$success-color: #28a745;
+$danger-color: #dc3545;
+$warning-color: #ffc107;
+$info-color: #17a2b8;
+$light-color: #f8f9fa;
+$dark-color: #343a40;
+
+//  background colors
+$bg-white: #ffffff;
+$bg-black: #000000;
+$bg-primary: #007bff;
+$bg-secondary: #6c757d;
+$bg-success: #28a745;
+$bg-danger: #dc3545;
+$bg-warning: #ffc107;
+$bg-info: #17a2b8;
+$bg-light: #f8f9fa;
+$bg-dark: #343a40;
+
+// border colors
+$border-white: #ffffff;
+$border-black: #000000;
+$border-primary: #007bff;
+$border-secondary: #6c757d;
+$border-success: #28a745;
+$border-danger: #dc3545;
+$border-warning: #ffc107;
+$border-info: #17a2b8;
+$border-light: #f8f9fa;
+$border-dark: #343a40;

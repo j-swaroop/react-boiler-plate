@@ -1,0 +1,69 @@
+import { useEffect, useState } from 'react';
+import CircularProgressBar from '../components/sharedComponents/CircularProgressBar';
+import ScrollObserver from '../components/sharedComponents/ScrollObserver';
+import BasicPopup from '../components/sharedComponents/BasicPopup';
+import { useTranslation } from 'react-i18next';
+
+const HomePage = () => {
+  const { t } = useTranslation();
+  const [isLoading, setIsLoading] = useState(true);
+  const [isPopupOpen, setIsPopupOpen] = useState(false);
+
+  const handleScroll = () => {
+    console.log('scrolled to end');
+  };
+
+  const triggerError = () => {
+    throw new Error('Error triggered from HomePage!');
+  };
+
+  useEffect(() => {
+    const timer = setTimeout(() => {
+      setIsLoading(false);
+    }, 3000);
+
+    return () => clearTimeout(timer);
+  }, []);
+
+  return (
+    <div className="home-page">
+      {isLoading ? (
+        <CircularProgressBar />
+      ) : (
+        <div className="home-page-content">
+          <div className="welcome-container">
+            <h1 className="welcome-title">{t('welcome')}</h1>
+            <div style={{ display: 'flex', gap: '10px' }}>
+              <button onClick={() => setIsPopupOpen(true)}>Open Popup</button>
+              <button
+                onClick={triggerError}
+                style={{
+                  backgroundColor: '#dc3545',
+                  color: 'white',
+                  border: 'none',
+                  padding: '0.5rem 1rem',
+                  borderRadius: '4px',
+                  cursor: 'pointer',
+                }}
+              >
+                Test Error Boundary
+              </button>
+            </div>
+          </div>
+          <ScrollObserver onScrolledToEnd={handleScroll} />
+        </div>
+      )}
+
+      {isPopupOpen && (
+        <BasicPopup onPopupOutsideClick={() => setIsPopupOpen(false)}>
+          <div className="popup-content">
+            <h2>Popup Content</h2>
+            <p>This is the content of the popup.</p>
+          </div>
+        </BasicPopup>
+      )}
+    </div>
+  );
+};
+
+export default HomePage;

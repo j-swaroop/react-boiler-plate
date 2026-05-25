@@ -1,0 +1,92 @@
+// =============================================================================
+// AUTH PAGE
+// =============================================================================
+@use '../abstracts' as *;
+
+.auth-page {
+    min-height: 100vh;
+    background-color: $bg-light;
+
+    .main-content {
+        .auth-section {
+            padding: 4rem 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+
+            .auth-card {
+                background-color: $bg-white;
+                border-radius: 1rem;
+                box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+                padding: 2rem;
+                max-width: 400px;
+                width: 100%;
+
+                @media (min-width: 768px) {
+                    padding: 3rem;
+                }
+
+                .auth-title {
+                    color: $primary-color;
+                    font-size: 2rem;
+                    font-weight: 700;
+                    margin-bottom: 0.5rem;
+                    text-align: center;
+                }
+
+                .auth-subtitle {
+                    color: $color-black;
+                    text-align: center;
+                    margin-bottom: 2rem;
+                }
+
+                .auth-form {
+                    .form-group {
+                        margin-bottom: 1.5rem;
+
+                        .form-label {
+                            display: block;
+                            margin-bottom: 0.5rem;
+                            font-weight: 500;
+                            color: $color-black;
+                        }
+
+                        .form-control {
+                            width: 100%;
+                            padding: 0.75rem 1rem;
+                            border: 1px solid $border-dark;
+                            border-radius: 0.5rem;
+                            font-size: 1rem;
+                            transition: border-color $transition-base;
+
+                            &:focus {
+                                outline: none;
+                                border-color: $primary-color;
+                                box-shadow: 0 0 0 3px rgba($primary-color, 0.1);
+                            }
+                        }
+                    }
+
+                    .btn-block {
+                        width: 100%;
+                        padding: 0.75rem 1rem;
+                        font-size: 1rem;
+                        font-weight: 500;
+                    }
+                }
+
+                .auth-info {
+                    margin-top: 1.5rem;
+                    text-align: center;
+
+                    .text-muted {
+                        font-size: 0.875rem;
+                        color: $color-black;
+                        margin: 0;
+                    }
+                }
+            }
+        }
+    }
+}

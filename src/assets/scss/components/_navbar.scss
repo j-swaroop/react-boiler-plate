@@ -1,0 +1,83 @@
+// =============================================================================
+// NAVBAR LAYOUT
+// =============================================================================
+@use '../abstracts' as *;
+
+.navbar {
+    background-color: $bg-white;
+    border-bottom: .0625rem solid $border-dark;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    .navbar-container {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 1rem 1.5rem;
+        max-width: 1200px;
+        margin: 0 auto;
+
+        @media (min-width: 768px) {
+            padding: 1.5rem;
+        }
+    }
+
+    .navbar-brand {
+        .navbar-logo {
+            color: $primary-color;
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin: 0;
+            text-decoration: none;
+
+            @media (min-width: 768px) {
+                font-size: 1.75rem;
+            }
+
+            &:hover {
+                color: $bg-primary;
+            }
+        }
+    }
+
+    .navbar-nav {
+        display: flex;
+        align-items: center;
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        gap: 1.5rem;
+
+        @media (min-width: 768px) {
+            gap: 2rem;
+        }
+
+        .nav-item {
+            .nav-link {
+                color: $color-black;
+                text-decoration: none;
+                font-weight: 500;
+                transition: color $transition-base;
+
+                &:hover {
+                    color: $primary-color;
+                }
+
+                &.active {
+                    color: $primary-color;
+                    font-weight: 600;
+                }
+            }
+        }
+    }
+
+    .navbar-actions {
+        .btn {
+            @media (min-width: 768px) {
+                padding: 0.5rem 1rem;
+            }
+        }
+    }
+}

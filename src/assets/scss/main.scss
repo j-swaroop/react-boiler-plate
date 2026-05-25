@@ -1,0 +1,24 @@
+// =============================================================================
+// MAIN SCSS FILE
+// =============================================================================
+
+// 1. Base Styles
+@import 'base/reset';
+@import 'base/typography';
+@import 'base/base';
+
+// 2. Components
+@import 'components/navbar';
+@import 'components/error-boundary';
+
+// 3. Shared Components
+@import 'components/sharedComponents/circular-progress-bar';
+@import 'components/sharedComponents/basic-popup';
+
+// 4. Pages
+@import 'pages/home';
+@import 'pages/auth';
+@import 'pages/not-found';
+
+// 5. Utilities (should be last for specificity)
+@import 'utilities/spacing';
